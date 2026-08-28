@@ -3,7 +3,7 @@
 
 # DilatedToothSegNet: Tooth Segmentation Network on 3D Dental Meshes Through Increasing Receptive Vision
 
-<img src="images/image18.gif" width="300"/> <img src="images/image20.gif" width="300"/> 
+<img src="https://github.com/ibanknatoPrad/dilated_tooth_seg_net/images/image18.gif" width="300"/> <img src="https://github.com/ibanknatoPrad/dilated_tooth_seg_net/images/image20.gif" width="300"/> 
 
 This repository contains the code for the journal paper: <br>
 **DilatedToothSegNet: Tooth Segmentation Network on 3D Dental Meshes Through Increasing Receptive Vision <br>
